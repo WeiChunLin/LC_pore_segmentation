@@ -1,0 +1,90 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env
+.envrc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Logs / temp
+logs/
+*.log
+*.tmp
+*.bak
+
+# =========================
+# Data - never commit raw/private images or labels
+# =========================
+data/raw/
+data/processed/
+data/predict_images/
+datasets/
+raw_data/
+processed_data/
+private_data/
+patient_data/
+**/*PHI*
+**/*phi*
+**/*MRN*
+**/*mrn*
+
+# Keep folder structure placeholders if desired
+!data/.gitkeep
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/predict_images/.gitkeep
+
+# =========================
+# Outputs
+# =========================
+outputs/experiments/
+outputs/predictions_test/
+predictions/
+figures/tmp/
+
+# Keep pretrained folder visible
+!outputs/
+!outputs/pretrained/
+!outputs/pretrained/.gitkeep
+
+# Ignore all common model artifacts by default
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# Re-include curated pretrained weights for Git LFS tracking
+!outputs/pretrained/*.pth
+!outputs/pretrained/*.pt
+!outputs/pretrained/*.ckpt
+!outputs/pretrained/*.onnx
+
+# =========================
+# Optional tabular outputs
+# =========================
+# Do NOT ignore all CSV/XLSX globally, because train/eval metadata may be useful.
+# If needed, ignore only generated experiment tables inside outputs.
+outputs/**/*.csv
+outputs/**/*.xlsx

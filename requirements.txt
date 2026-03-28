@@ -1,0 +1,11 @@
+numpy
+pandas
+Pillow
+opencv-python
+scikit-learn
+PyYAML
+tqdm
+torch
+torchvision
+segmentation-models-pytorch
+timm
